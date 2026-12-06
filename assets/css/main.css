@@ -131,6 +131,11 @@ ul { padding-left: 1.2rem; }
 .pub { display: flex; gap: 1.2rem; padding: 1rem 0; }
 .pub + .pub { border-top: 1px solid var(--border); }
 .pub-venue { flex: 0 0 90px; }
+.pub.has-previews .pub-venue { flex-basis: 120px; }
+.pub-preview {                 /* image from assets/img/publication_preview/, set by `preview:` in _data/publications.yml */
+  display: block; width: 100%; height: auto; margin-top: .5rem;
+  border: 1px solid var(--border); border-radius: 4px; background: #fff;
+}
 .badge {
   display: block; text-align: center; background: var(--accent); color: #fff;
   border-radius: 4px; font-size: .78rem; font-weight: 500; padding: .2rem .3rem;
@@ -154,7 +159,8 @@ ul { padding-left: 1.2rem; }
 .pub.show-abs .pub-abstract { display: block; }
 @media (max-width: 600px) {
   .pub { flex-direction: column; gap: .4rem; }
-  .pub-venue { flex-basis: auto; width: 90px; }
+  .pub-venue, .pub.has-previews .pub-venue { flex-basis: auto; width: 90px; }
+  .pub-preview { width: 160px; }
 }
 
 /* ---------- tags ---------- */

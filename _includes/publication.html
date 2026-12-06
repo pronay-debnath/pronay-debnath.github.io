@@ -1,7 +1,13 @@
 {% comment %} Renders one publication. Used by the home page and the publications page. {% endcomment %}
 {% assign p = include.pub %}
-<li class="pub">
-  <div class="pub-venue"><span class="badge">{{ p.abbr | default: p.year }}</span></div>
+{% assign preview = p.preview | strip %}
+{% comment %} Preview column is widened for every entry once any publication has a preview image. {% endcomment %}
+{% assign previews = site.data.publications | where_exp: "x", "x.preview and x.preview != ''" | size %}
+<li class="pub{% if previews > 0 %} has-previews{% endif %}">
+  <div class="pub-venue">
+    <span class="badge">{{ p.abbr | default: p.year }}</span>
+    {% if preview != "" %}<img class="pub-preview" src="{{ '/assets/img/publication_preview/' | append: preview | relative_url }}" alt="Preview of {{ p.title | escape }}" loading="lazy">{% endif %}
+  </div>
   <div class="pub-body">
     <div class="pub-title">{{ p.title }}</div>
     <div class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>

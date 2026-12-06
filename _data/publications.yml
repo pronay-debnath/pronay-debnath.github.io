@@ -2,6 +2,7 @@
 #
 # Required: title, authors, venue, year
 # Optional: abbr (badge text, defaults to year), status (small tag), selected, abstract
+# Preview: image file name in assets/img/publication_preview/ (e.g. paper.png); empty = no image
 # Link buttons: arxiv, code, dataset, pdf, website, slides, poster; a button appears only when its field has a value
 #
 # Authors: the site owner's name is wrapped in ** ** (rendered bold and underlined).
@@ -12,6 +13,7 @@
   venue: International Conference on Advanced Communication and Intelligent Systems (Springer Nature)
   abbr: ICACIS 2024
   year: 2024
+  preview: "celeb-fbi.png"
   # status: Accepted
   selected: true
   abstract: >-
@@ -39,6 +41,7 @@
   venue: Advances in Electrical, Computing, Communications and Sustainable Technologies (IEEE)
   abbr: ICAECT 2025
   year: 2025
+  preview: "cinexdrama.png"
   selected: true
   abstract: >-
     In recent years, YouTube has become the leading platform for Bangla movies and dramas, where viewers express their opinions in comments that convey their sentiments about the content. However, not all comments are relevant for sentiment analysis, necessitating a filtering mechanism. We propose a system that first assesses the relevance of comments and then analyzes the sentiment of those deemed relevant. We introduce a dataset of 14,000 manually collected and preprocessed comments, annotated for relevance (relevant or irrelevant) and sentiment (positive or negative). Eight transformer models, including BanglaBERT, were used for classification tasks, with BanglaBERT achieving the highest accuracy (83.99% for relevance detection and 93.3% for sentiment analysis). The study also integrates LIME to interpret model decisions, enhancing transparency.
@@ -53,6 +56,7 @@
   venue: Proceedings of International Conference on Information Technology and Applications (Springer Nature)
   abbr: ICITA 2024
   year: 2024
+  preview: "toxicity.png"
   selected: true
   abstract: >-
     Social media platforms have a vital role in the modern world, serving as conduits for communication, the exchange of ideas, and the establishment of networks. However, the misuse of these platforms through toxic comments, which can range from offensive remarks to hate speech, is a concerning issue. This study focuses on identifying toxic comments in the Bengali language targeting three specific groups: transgender people, indigenous people, and migrant people, from multiple social media sources. The study delves into the intricate process of identifying and categorizing toxic language while considering the varying degrees of toxicity—high, medium, and low. The methodology involves creating a dataset, manual annotation, and employing pre-trained transformer models like Bangla-BERT, bangla-bert-base, distil-BERT and Bert-base-multilingual-cased for classification. Diverse assessment metrics such as accuracy, recall, precision, and F1-score are employed to evaluate the model’s effectiveness. The experimental findings reveal that Bangla-BERT surpasses alternative models, achieving an F1-score of 0.8903. This research exposes the complexity of toxicity in Bangla social media dialogues, revealing its differing impacts on diverse demographic groups.
@@ -66,6 +70,7 @@
   venue: International Conference on Computing and Communication Networks (Springer Nature), pp. 13–24
   abbr: ICCCN 2024
   year: 2024
+  preview: "nli.png"
   selected: false
   abstract: >-
     Natural Language Inference (NLI) is a cornerstone of Natural Language Processing (NLP), providing insights into the entailment relationships between text pairings. It is a critical component of Natural Language Understanding (NLU), demonstrating the ability to extract information from spoken or written interactions. NLI is mainly concerned with determining the entailment relationship between two statements, known as the premise and hypothesis. When the premise logically implies the hypothesis, the pair is labeled “entailment”. If the hypothesis contradicts the premise, the pair receives the “contradiction” label. When there is insufficient evidence to establish a connection, the pair is described as “neutral”. Despite the success of Large Language Models (LLMs) in various tasks, their effectiveness in NLI remains constrained by issues like low-resource domain accuracy, model overconfidence, and difficulty in capturing human judgment disagreements. This study addresses the underexplored area of evaluating LLMs in low-resourced languages such as Bengali. Through a comprehensive evaluation, we assess the performance of prominent LLMs and state-of-the-art (SOTA) models in Bengali NLP tasks, focusing on natural language inference. Utilizing the XNLI dataset, we conduct zero-shot and few-shot evaluations, comparing LLMs like GPT-3.5 Turbo and Gemini 1.5 Pro with models such as BanglaBERT, Bangla BERT Base, DistilBERT, mBERT, and sahajBERT. Our findings reveal that while LLMs can achieve comparable or superior performance to fine-tuned SOTA models in few-shot scenarios, further research is necessary to enhance our understanding of LLMs in languages with modest resources like Bengali. This study underscores the importance of continued efforts in exploring LLM capabilities across diverse linguistic contexts.Our implementations are now available for public access at: https://github.com/fatemafaria142/Large-Language-Models-Over-Transformer-Models-for-Bangla-NLI
@@ -79,6 +84,7 @@
   venue: Preprint
   abbr: Preprint
   year: 2026
+  preview: "retinal.png"
   status: Under Journal Review
   selected: false
   abstract: >-
@@ -89,10 +95,11 @@
 
 - title: "BanglaMemeEvidence: A Multimodal Benchmark Dataset for Explanatory Evidence Detection in Bengali Memes"
   authors: "Fatema Tuj Johora Faria, Mukaffi Bin Moin, Md. Mahfuzur Rahman, **Pronay Debnath**, Asif Iftekher Fahim, Faisal Muhammad Shah"
-  venue: Preprint
-  abbr: Preprint
+  venue: International Conference on Innovations in Computational Intelligence and Computer Vision
+  abbr: ICICV 2026
   year: 2026
-  status: Under Review
+  preview: "meme.png"
+  status: Accepted
   selected: false
   abstract: >-
     Memes have become influential communication tools on social media, combining viral visuals with concise messaging to convey impactful ideas. While substantial research has examined the affective dimensions of memes, key challenges such as detecting harmful content, identifying cyberbullying, and performing accurate sentiment analysis remain critical, largely due to the need for deeper contextual understanding. In this paper, we introduce MemeEvidenceDetect, a hybrid task aimed at analyzing a meme and its contextual information to identify specific sentences that explain or elucidate its meaning and humor. To support this task, we present BanglaMemeEvidence, a curated dataset of 2,917 Bengali memes, emphasizing its significance as a resource for the Bangla language. Each meme is annotated with natural language explanations, including Meme OCR, Meme Context, and Evidence Sentences, alongside relevance scores that reflect the relationship between a meme and its corresponding annotations. To address the gap in dynamically inferring a meme's context, we propose BengaliMemeEvidenceNet, a hybrid multimodal framework that integrates textual and visual features for comprehensive meme representation. Our experiments demonstrate the effectiveness of BengaliMemeEvidenceNet, achieving an F1 score of 0.74. To the best of our knowledge, this is the first study to focus on evidence detection in Bengali memes, marking a notable step forward in the analysis of memes in low-resource languages.
