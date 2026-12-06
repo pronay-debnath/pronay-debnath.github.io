@@ -2,7 +2,7 @@
    Theme colors (light mode in :root, dark mode in [data-theme="dark"])
    ===================================================================== */
 :root {
-  --accent: #1a2161;          /* links, highlights (light mode) */
+  --accent: #800080;          /* links, highlights (light mode) */
   --bg: #ffffff;
   --bg-soft: #f6f6f8;
   --text: #1f1f24;

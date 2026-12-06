@@ -54,6 +54,7 @@ defaults:
 
 exclude:
   - README.md
+  - SETUP_GUIDE.md
   - Gemfile
   - Gemfile.lock
   - vendor
