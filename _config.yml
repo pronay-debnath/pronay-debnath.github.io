@@ -41,7 +41,7 @@ home_show_selected_publications: true       # publications with `selected: true`
 # ---------------------------------------------------------------------
 # Build settings
 # ---------------------------------------------------------------------
-url: "https://pronay2021.github.io"
+url: "https://pronay-debnath.github.io"
 baseurl: ""    # empty for a username.github.io repository
 
 markdown: kramdown
