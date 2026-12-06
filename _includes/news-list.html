@@ -1,0 +1,11 @@
+{% comment %} Shows news from _data/news.yml. Pass limit=5 to show only the latest 5. {% endcomment %}
+{% assign items = site.data.news | sort: "date" | reverse %}
+{% assign limit = include.limit | default: items.size %}
+<table class="news-table">
+  {% for n in items limit: limit %}
+  <tr>
+    <th>{{ n.date | date: "%b %d, %Y" }}</th>
+    <td>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</td>
+  </tr>
+  {% endfor %}
+</table>

@@ -1,0 +1,101 @@
+# Publications page (grouped by year) and the home page (entries with `selected: true`).
+#
+# Required: title, authors, venue, year
+# Optional: abbr (badge text, defaults to year), status (small tag), selected, abstract
+# Link buttons: arxiv, code, dataset, pdf, website, slides, poster; a button appears only when its field has a value
+#
+# Authors: the site owner's name is wrapped in ** ** (rendered bold and underlined).
+# Abstract: use `abstract: >-` followed by the text on indented lines (safe for colons and quotes).
+
+- title: "Celeb-FBI: A Benchmark Dataset on Human Full Body Images and Age, Gender, Height and Weight Estimation using Deep Learning Approach"
+  authors: "**Pronay Debnath**, Usafa Akther Rifa, Busra Kamal Rafa, Ali Haider Talukder Akib, and Md Aminur Rahman"
+  venue: International Conference on Advanced Communication and Intelligent Systems (Springer Nature)
+  abbr: ICACIS 2024
+  year: 2024
+  # status: Accepted
+  selected: true
+  abstract: >-
+    The scarcity of comprehensive datasets in surveillance, identification, image retrieval
+    systems, and healthcare poses a significant challenge for researchers in exploring new
+    methodologies and advancing knowledge in these respective fields. Furthermore, the need for
+    full-body image datasets with detailed attributes like height, weight, age, and gender is
+    particularly significant in areas such as fashion industry analytics, ergonomic design
+    assessment, virtual reality avatar creation, and sports performance analysis. To address this
+    gap, we have created the 'Celeb-FBI' dataset which contains 7,211 full-body images of
+    individuals accompanied by detailed information on their height, age, weight, and gender.
+    Following the dataset creation, we proceed with the preprocessing stages, including image
+    cleaning, scaling, and the application of Synthetic Minority Oversampling Technique (SMOTE).
+    Subsequently, utilizing this prepared dataset, we employed three deep learning approaches:
+    Convolutional Neural Network (CNN), 50-layer ResNet, and 16-layer VGG, which are used for
+    estimating height, weight, age, and gender from human full-body images. From the results
+    obtained, ResNet-50 performed best for the system with an accuracy rate of 79.18% for age,
+    95.43% for gender, 85.60% for height and 81.91% for weight.
+  arxiv: https://arxiv.org/abs/2407.03486
+  code:
+  dataset: https://www.kaggle.com/datasets/pronaydebnath1/celeb-fbi/data
+
+- title: "CinexDrama: Relevance Detection and Sentiment Analysis of Bangla YouTube Comments on Movie-Drama using Transformers: Insights from Interpretability Tool"
+  authors: "Usafa Akther Rifa, **Pronay Debnath**, Busra Kamal Rafa, Shamaun Safa Hridi, and Md Aminur Rahman"
+  venue: Advances in Electrical, Computing, Communications and Sustainable Technologies (IEEE)
+  abbr: ICAECT 2025
+  year: 2025
+  selected: true
+  abstract: >-
+    In recent years, YouTube has become the leading platform for Bangla movies and dramas, where viewers express their opinions in comments that convey their sentiments about the content. However, not all comments are relevant for sentiment analysis, necessitating a filtering mechanism. We propose a system that first assesses the relevance of comments and then analyzes the sentiment of those deemed relevant. We introduce a dataset of 14,000 manually collected and preprocessed comments, annotated for relevance (relevant or irrelevant) and sentiment (positive or negative). Eight transformer models, including BanglaBERT, were used for classification tasks, with BanglaBERT achieving the highest accuracy (83.99% for relevance detection and 93.3% for sentiment analysis). The study also integrates LIME to interpret model decisions, enhancing transparency.
+  arxiv:
+  code:
+  dataset:
+  website: https://ieeexplore.ieee.org/document/10958920
+
+
+- title: "Assessing the Level of Toxicity Against Distinct Groups in Bangla Social Media Comments: A Comprehensive Investigation"
+  authors: "Mukaffi Bin Moin, **Pronay Debnath**, Usafa Akther Rifa, and Rijeet Bin Anis"
+  venue: Proceedings of International Conference on Information Technology and Applications (Springer Nature)
+  abbr: ICITA 2024
+  year: 2024
+  selected: true
+  abstract: >-
+    Social media platforms have a vital role in the modern world, serving as conduits for communication, the exchange of ideas, and the establishment of networks. However, the misuse of these platforms through toxic comments, which can range from offensive remarks to hate speech, is a concerning issue. This study focuses on identifying toxic comments in the Bengali language targeting three specific groups: transgender people, indigenous people, and migrant people, from multiple social media sources. The study delves into the intricate process of identifying and categorizing toxic language while considering the varying degrees of toxicity—high, medium, and low. The methodology involves creating a dataset, manual annotation, and employing pre-trained transformer models like Bangla-BERT, bangla-bert-base, distil-BERT and Bert-base-multilingual-cased for classification. Diverse assessment metrics such as accuracy, recall, precision, and F1-score are employed to evaluate the model’s effectiveness. The experimental findings reveal that Bangla-BERT surpasses alternative models, achieving an F1-score of 0.8903. This research exposes the complexity of toxicity in Bangla social media dialogues, revealing its differing impacts on diverse demographic groups.
+  arxiv:
+  code:
+  dataset:
+  website: https://link.springer.com/chapter/10.1007/978-981-96-1758-6_46
+
+- title: "Unraveling the Dominance of Large Language Models Over Transformer Models for Bangla Natural Language Inference: A Comprehensive Study"
+  authors: "Fatema Tuj Johora Faria, Mukaffi Bin Moin, Asif Iftekher Fahim, **Pronay Debnath**, and Faisal Muhammad Shah"
+  venue: International Conference on Computing and Communication Networks (Springer Nature), pp. 13–24
+  abbr: ICCCN 2024
+  year: 2024
+  selected: false
+  abstract: >-
+    Natural Language Inference (NLI) is a cornerstone of Natural Language Processing (NLP), providing insights into the entailment relationships between text pairings. It is a critical component of Natural Language Understanding (NLU), demonstrating the ability to extract information from spoken or written interactions. NLI is mainly concerned with determining the entailment relationship between two statements, known as the premise and hypothesis. When the premise logically implies the hypothesis, the pair is labeled “entailment”. If the hypothesis contradicts the premise, the pair receives the “contradiction” label. When there is insufficient evidence to establish a connection, the pair is described as “neutral”. Despite the success of Large Language Models (LLMs) in various tasks, their effectiveness in NLI remains constrained by issues like low-resource domain accuracy, model overconfidence, and difficulty in capturing human judgment disagreements. This study addresses the underexplored area of evaluating LLMs in low-resourced languages such as Bengali. Through a comprehensive evaluation, we assess the performance of prominent LLMs and state-of-the-art (SOTA) models in Bengali NLP tasks, focusing on natural language inference. Utilizing the XNLI dataset, we conduct zero-shot and few-shot evaluations, comparing LLMs like GPT-3.5 Turbo and Gemini 1.5 Pro with models such as BanglaBERT, Bangla BERT Base, DistilBERT, mBERT, and sahajBERT. Our findings reveal that while LLMs can achieve comparable or superior performance to fine-tuned SOTA models in few-shot scenarios, further research is necessary to enhance our understanding of LLMs in languages with modest resources like Bengali. This study underscores the importance of continued efforts in exploring LLM capabilities across diverse linguistic contexts.Our implementations are now available for public access at: https://github.com/fatemafaria142/Large-Language-Models-Over-Transformer-Models-for-Bangla-NLI
+  arxiv:
+  code: https://github.com/fatemafaria142/Large-Language-Models-Over-Transformer-Models-for-Bangla-NLI
+  dataset: https://huggingface.co/datasets/csebuetnlp/xnli_bn
+  website: https://link.springer.com/chapter/10.1007/978-981-96-6124-4_2
+
+- title: "Explainable Convolutional Neural Networks for Retinal Fundus Classification and Cutting-Edge Segmentation Models for Retinal Blood Vessels from Fundus Images"
+  authors: "Fatema Tuj Johora Faria, Mukaffi Bin Moin, **Pronay Debnath**, Asif Iftekher Fahim, Faisal Muhammad Shah"
+  venue: Preprint
+  abbr: Preprint
+  year: 2026
+  status: Under Journal Review
+  selected: false
+  abstract: >-
+    Early detection of vision-threatening conditions such as diabetic retinopathy, glaucoma, and agerelated macular degeneration depends on retinal fundus image analysis, but manual assessment is slow andexpert-dependent.Automatedconvolutionalneuralnetworksclassifyfundusimagesaccuratelyyet act as black boxes, and existing retinal vessel segmentation methods lose discriminative power under pathology andseldomexploit attention or transformer backbones.UsingthepublicFIVESandDRIVE fundus datasets, we develop a two-pipeline framework that pairs interpretable four-class disease classification with attention- and transformer-based vessel segmentation, organised in three stages: (1) FIVES images are augmented by rotation and horizontal and vertical flips and used to fine-tune eight ImageNet-pretrained CNNs: ResNet101, DenseNet169, Xception, InceptionV3, DenseNet121, InceptionResNetV2, ResNet50, and EfficientNetB0. (2) Five gradient-based explanation methods, Grad-CAM, Grad-CAM++, Score-CAM, Faster Score-CAM, and Layer-CAM, are computed on the final convolutional block of each classifier and compared qualitatively across architectures. (3) Ten U-Net variants are benchmarked for vessel segmentation: TransUNet (hybrid CNN–Transformer encoder) and Attention U-Net (gated skip connections), evaluated with ResNet50V2, ResNet101V2, and ResNet152V2 backbones, along with additional Attention U-Net configurations using DenseNet backbones, and the fully transformer-based Swin-UNet. ResNet101 gives the highest classification accuracy: 94.17% (F1 0.942) > 88.33% for EfficientNetB0. For segmentation, the architecture ranking is consistent on both datasets: Attention U-Net > TransUNet > Swin-UNet. The strongest configuration is Attention U-Net with a ResNet101V2 backbone: FIVES IoU 0.722, Dice 0.838; DRIVE IoU0.648, Dice 0.787, lifting DRIVE IoU 60.80 → 64.83 over a prior custom U-Net. Among explanation methods, Score-CAM gives the most spatially focused maps. Across both tasks, deep residual backbones outperform transformer-only designs, and gated skip connections contribute more than transformer encoders to vessel delineation under pathology.
+  arxiv:
+  code:
+  dataset:
+
+- title: "BanglaMemeEvidence: A Multimodal Benchmark Dataset for Explanatory Evidence Detection in Bengali Memes"
+  authors: "Fatema Tuj Johora Faria, Mukaffi Bin Moin, Md. Mahfuzur Rahman, **Pronay Debnath**, Asif Iftekher Fahim, Faisal Muhammad Shah"
+  venue: Preprint
+  abbr: Preprint
+  year: 2026
+  status: Under Review
+  selected: false
+  abstract: >-
+    Memes have become influential communication tools on social media, combining viral visuals with concise messaging to convey impactful ideas. While substantial research has examined the affective dimensions of memes, key challenges such as detecting harmful content, identifying cyberbullying, and performing accurate sentiment analysis remain critical, largely due to the need for deeper contextual understanding. In this paper, we introduce MemeEvidenceDetect, a hybrid task aimed at analyzing a meme and its contextual information to identify specific sentences that explain or elucidate its meaning and humor. To support this task, we present BanglaMemeEvidence, a curated dataset of 2,917 Bengali memes, emphasizing its significance as a resource for the Bangla language. Each meme is annotated with natural language explanations, including Meme OCR, Meme Context, and Evidence Sentences, alongside relevance scores that reflect the relationship between a meme and its corresponding annotations. To address the gap in dynamically inferring a meme's context, we propose BengaliMemeEvidenceNet, a hybrid multimodal framework that integrates textual and visual features for comprehensive meme representation. Our experiments demonstrate the effectiveness of BengaliMemeEvidenceNet, achieving an F1 score of 0.74. To the best of our knowledge, this is the first study to focus on evidence detection in Bengali memes, marking a notable step forward in the analysis of memes in low-resource languages.
+  arxiv: https://arxiv.org/abs/2607.03981
+  code:
+  dataset:

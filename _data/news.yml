@@ -1,0 +1,5 @@
+# News page (_pages/news.html), sorted by date automatically (newest first).
+# Fields: date (YYYY-MM-DD), text (Markdown allowed)
+#
+# - date: 2026-12-01
+#   text: Paper accepted at **Conference 2026**.

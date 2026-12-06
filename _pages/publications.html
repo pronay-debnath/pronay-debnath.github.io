@@ -1,0 +1,13 @@
+---
+title: Publications
+subtitle: " "
+permalink: /publications/
+---
+{% comment %} Data: _data/publications.yml {% endcomment %}
+{% assign by_year = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% for group in by_year %}
+<h2 class="year">{{ group.name }}</h2>
+<ol class="pub-list">
+  {% for p in group.items %}{% include publication.html pub=p %}{% endfor %}
+</ol>
+{% endfor %}

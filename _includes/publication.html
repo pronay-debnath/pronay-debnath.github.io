@@ -1,0 +1,24 @@
+{% comment %} Renders one publication. Used by the home page and the publications page. {% endcomment %}
+{% assign p = include.pub %}
+<li class="pub">
+  <div class="pub-venue"><span class="badge">{{ p.abbr | default: p.year }}</span></div>
+  <div class="pub-body">
+    <div class="pub-title">{{ p.title }}</div>
+    <div class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+    <div class="pub-meta">
+      <em>{{ p.venue }}</em>{% if p.status %} <span class="tag">{{ p.status }}</span>{% endif %}
+    </div>
+    {% comment %} A button is shown only when its field has a value. Empty = hidden. {% endcomment %}
+    {% assign abs = p.abstract | strip %}
+    {% assign fields = "arxiv,pdf,code,dataset,website,slides,poster" | split: "," %}
+    {% assign labels = "arXiv,PDF,Code,Dataset,Website,Slides,Poster" | split: "," %}
+    <div class="pub-links">
+      {% if abs != "" %}<button class="btn-sm" onclick="this.closest('.pub').classList.toggle('show-abs')">Abs</button>{% endif %}
+      {% for f in fields %}
+        {% assign link = p[f] | strip %}
+        {% if link != "" %}<a class="btn-sm" href="{{ link | relative_url }}" target="_blank" rel="noopener">{{ labels[forloop.index0] }}</a>{% endif %}
+      {% endfor %}
+    </div>
+    {% if abs != "" %}<div class="pub-abstract">{{ abs }}</div>{% endif %}
+  </div>
+</li>

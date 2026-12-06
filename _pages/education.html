@@ -1,0 +1,30 @@
+---
+title: Education & Awards
+permalink: /education/
+---
+{% comment %} Data: _data/education.yml and _data/awards.yml {% endcomment %}
+<h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+<div class="timeline">
+  {% for e in site.data.education %}
+  <div class="timeline-item">
+    <div class="timeline-date">{{ e.start }} – {{ e.end }}</div>
+    <div class="timeline-body">
+      <h3>{{ e.degree }}</h3>
+      <div class="timeline-org">{{ e.institution }}{% if e.location %}, {{ e.location }}{% endif %}</div>
+      {% if e.grade %}<div class="timeline-grade">{{ e.grade }}</div>{% endif %}
+      {% if e.details %}<ul>{% for d in e.details %}<li>{{ d | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<h2 class="section-title"><i class="fa-solid fa-trophy"></i> Awards &amp; Honors</h2>
+<table class="news-table">
+  {% for a in site.data.awards %}
+  <tr>
+    <th>{{ a.year }}</th>
+    <td><strong>{{ a.title }}</strong>{% if a.organization %}, {{ a.organization }}{% endif %}
+      {% if a.description %}<br><span class="muted">{{ a.description }}</span>{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table>

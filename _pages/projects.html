@@ -1,0 +1,23 @@
+---
+title: Projects
+subtitle: Research and personal projects I have worked on.
+permalink: /projects/
+published: false   # page disabled; set to true and re-enable the nav entry in _config.yml
+---
+{% comment %} Cards from _data/projects.yml {% endcomment %}
+<div class="card-grid">
+  {% for p in site.data.projects %}
+  <{% if p.link %}a href="{{ p.link | relative_url }}" target="_blank" rel="noopener"{% else %}div{% endif %} class="card">
+    {% if p.image %}<img class="card-img" src="{{ p.image | relative_url }}" alt="{{ p.title }}">
+    {% else %}<div class="card-img card-img-placeholder"><i class="fa-solid fa-flask"></i></div>{% endif %}
+    <div class="card-body">
+      <h3 class="card-title">{{ p.title }}</h3>
+      <p>{{ p.description }}</p>
+      <div class="card-footer">
+        {% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+        {% if p.year %}<span class="card-year">{{ p.year }}</span>{% endif %}
+      </div>
+    </div>
+  </{% if p.link %}a{% else %}div{% endif %}>
+  {% endfor %}
+</div>

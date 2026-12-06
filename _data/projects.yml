@@ -1,0 +1,9 @@
+# Projects page (_pages/projects.html), shown as cards in this order.
+# Fields: title, description, image (optional), tags (optional list), link (optional), year (optional)
+#
+# - title: Project name
+#   description: One or two sentences about the project.
+#   image: /assets/img/project.jpg
+#   tags: [NLP, PyTorch]
+#   link: https://github.com/username/repo
+#   year: 2026

@@ -1,0 +1,24 @@
+# Education section of the Education page, in display order (newest first).
+# Fields: degree, institution, location, start, end, grade (optional), details (optional list, Markdown allowed)
+
+- degree: B.Sc. in Computer Science and Engineering
+  institution: Ahsanullah University of Science and Technology (AUST)
+  location: Dhaka, Bangladesh
+  start: Jul 2019
+  end: Dec 2023
+  grade: "CGPA: 3.50 / 4.00"
+  details:
+    - "Thesis: *Celeb-FBI: A Benchmark Dataset on Human Full Body Images and Age, Gender, Height and Weight Estimation using Deep Learning Approach*"
+    - "Advisor: [Mr. Md. Aminur Rahman](https://www.aust.edu/cse/faculty_member/mr_md_aminur_rahman)"
+
+- degree: Higher Secondary Certificate (HSC)
+  institution: Government Science College
+  location: Dhaka, Bangladesh
+  start: Mar 2016
+  end: Mar 2018
+
+- degree: Secondary School Certificate (SSC)
+  institution: Motijheel Model High School and College
+  location: Dhaka, Bangladesh
+  start: Jan 2014
+  end: Jan 2016

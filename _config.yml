@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------------
+# Site settings (restart `jekyll serve` after editing this file)
+# ---------------------------------------------------------------------
+
+first_name: Pronay
+last_name: Debnath
+title: Pronay Debnath                       # browser tab title
+description: >-
+  Personal academic portfolio of Pronay Debnath: research, publications, education and CV.
+
+location: Dhaka, Bangladesh                 # shown under the profile photo
+
+profile_image: /assets/img/pronay.jpg       # file in assets/img/
+cv_pdf: /assets/pdf/pronay_CV.pdf           # file in assets/pdf/ (name is case-sensitive)
+cv_last_updated: December 2026
+
+# Social icons under the profile photo; empty value = hidden
+socials:
+  email: pronaydebnath99@gmail.com
+  google_scholar: "https://scholar.google.com/citations?user=GLp9xZkAAAAJ&hl=en"
+  orcid: "https://orcid.org/0009-0006-3900-5345"
+  researchgate: "https://www.researchgate.net/profile/Pronay-Debnath"
+  github: "https://github.com/pronay2021"
+  linkedin: "https://www.linkedin.com/in/pronay-debnath/"
+  x: ""
+
+# Navigation menu, in display order; comment out a line to hide it
+nav:
+  - { title: About,        url: / }
+  # - { title: News,         url: /news/ }
+  - { title: Publications, url: /publications/ }
+  # - { title: Projects,     url: /projects/ }
+  - { title: Education,    url: /education/ }
+  - { title: Experience,   url: /experience/ }
+  - { title: CV,           url: /cv/ }
+
+# Home page sections
+home_news_count: 5                          # used only if a news section is added to _layouts/about.html
+home_show_selected_publications: true       # publications with `selected: true`
+
+# ---------------------------------------------------------------------
+# Build settings
+# ---------------------------------------------------------------------
+url: "https://pronay2021.github.io"
+baseurl: ""    # empty for a username.github.io repository
+
+markdown: kramdown
+permalink: pretty
+include: [_pages]
+
+defaults:
+  - scope: { path: "_pages" }
+    values: { layout: page }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github

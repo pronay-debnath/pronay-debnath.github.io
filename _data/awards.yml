@@ -1,0 +1,10 @@
+# Awards & Honors section of the Education page, in display order.
+# Fields: title, organization, year, description (optional). Quote values that contain a colon.
+
+- title: "AUST CSE Carnival 1.0: Intra AUST Project Showcasing"
+  organization: Ahsanullah University of Science and Technology
+  year: 2023
+
+- title: "Codeware19: Intra AUST Programming Contest"
+  organization: Ahsanullah University of Science and Technology
+  year: 2019

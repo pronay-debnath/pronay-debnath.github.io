@@ -1,0 +1,24 @@
+# Experience page, in display order (newest first).
+# Fields: role, organization, location, start, end, type (optional tag), link (optional), bullets (optional list, Markdown allowed)
+
+- role: AI Engineer
+  organization: SparkTech Agency
+  location: Dhaka, Bangladesh
+  start: Mar 2025
+  end: Present
+  type: Industry
+  bullets:
+    - "**Machine Learning & Deep Learning:** Developed and trained machine learning and deep learning models for real-world applications, covering data preprocessing, feature engineering, model training, evaluation and performance optimization with TensorFlow, Keras and Scikit-learn."
+    - "**AI Chatbots:** Built RAG-based and knowledge-based chatbots using the OpenAI API, LangChain and Hugging Face Transformers; implemented FAISS for vector search and added appointment scheduling with Google Sheets and email confirmation."
+    - "**Multimodal AI Solutions:** Built AI applications including text-to-image generation, image-to-text systems (food image ingredient analysis), video-to-text extraction and real-time object detection."
+
+- role: Coding Instructor
+  organization: Dreamers Academy
+  location: Dhaka, Bangladesh
+  start: Jan 2025
+  end: Feb 2025
+  type: Teaching
+  bullets:
+    - Taught Python programming, coding fundamentals, and Artificial Intelligence & Machine Learning concepts.
+    - Developed ML projects for hands-on learning and guided students through coding exercises and projects.
+    - Helped students with debugging and problem-solving.

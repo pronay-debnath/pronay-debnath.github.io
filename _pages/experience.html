@@ -1,0 +1,19 @@
+---
+title: Experience
+permalink: /experience/
+---
+{% comment %} Data: _data/experience.yml {% endcomment %}
+<div class="timeline">
+  {% for x in site.data.experience %}
+  <div class="timeline-item">
+    <div class="timeline-date">{{ x.start }} – {{ x.end }}</div>
+    <div class="timeline-body">
+      <h3>{{ x.role }} {% if x.type %}<span class="tag">{{ x.type }}</span>{% endif %}</h3>
+      <div class="timeline-org">
+        {% if x.link %}<a href="{{ x.link }}" target="_blank" rel="noopener">{{ x.organization }}</a>{% else %}{{ x.organization }}{% endif %}{% if x.location %}, {{ x.location }}{% endif %}
+      </div>
+      {% if x.bullets %}<ul>{% for b in x.bullets %}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</div>

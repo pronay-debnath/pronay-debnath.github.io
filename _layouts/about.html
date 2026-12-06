@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<div class="about">
+  <!-- Left: name and bio (index.md) -->
+  <div class="about-main">
+    <h1 class="about-name"><span class="brand-first">{{ site.first_name }}</span> {{ site.last_name }}</h1>
+    <div class="bio">
+      {{ content }}
+    </div>
+  </div>
+
+  <!-- Right: photo, location and social icons (_config.yml) -->
+  <aside class="profile-card">
+    <img class="profile-photo" src="{{ site.profile_image | relative_url }}" alt="Photo of {{ site.first_name }} {{ site.last_name }}">
+    {% if site.location %}<div class="profile-location"><i class="fa-solid fa-location-dot"></i> {{ site.location }}</div>{% endif %}
+    {% include social-icons.html %}
+  </aside>
+</div>
+
+
+{% if site.home_show_selected_publications %}
+{% assign selected = site.data.publications | where: "selected", true %}
+{% if selected.size > 0 %}
+<section class="home-section">
+  <h2><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
+  <ol class="pub-list">
+    {% for p in selected %}{% include publication.html pub=p %}{% endfor %}
+  </ol>
+</section>
+{% endif %}
+{% endif %}
